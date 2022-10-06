@@ -1,6 +1,6 @@
 ### [Home]():
-[Introduction: Callouts](wiki#how-do-callouts-work)    
-[Introduction: CalloutsExpanded](wiki#why-use-calloutsexpanded)    
+[Introduction: Callouts](#how-do-callouts-work)    
+[Introduction: CalloutsExpanded](#why-use-calloutsexpanded)    
 ### Constants:
 [CalloutConstantByThingDef](CalloutConstantByThingDef)    
 [CalloutConstantByPawnkindDef](CalloutConstantByPawnkindDef)    
