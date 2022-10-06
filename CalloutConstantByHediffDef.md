@@ -10,7 +10,7 @@ public class CalloutConstantByHediffDef : Def
 
 Example XML Constant:
 ```xml
-<CalloutsExpanded.CalloutConstantByHediffDef> <!-- Adds an extra constant that's true or false based on HediffDefs of the Pawn calling out -->
+<CalloutsExpanded.CalloutConstantByHediffDef>
     <defName>CalloutsExpanded_Mechanites</defName>
     <hediffDefs>
         <li>Scaria</li>
