@@ -11,3 +11,9 @@ The constant 'MILD' evaluates to true if the Pawn is Kind or a Wimp, as defined 
 
 ## Ok, then what does this mod do?
 CalloutsExpanded adds several new ways to define such constants.
+As of right now, constants can be defined by
+[ThingDef of the Pawn](/wiki/CalloutConstantByThingDef)
+[PawnKindDef of the Pawn](/wiki/CalloutConstantByPawnkindDef)
+[Hediffs afflicting the Pawn](/wiki/CalloutConstantByHediffDef)
+Hediffs at specific Stages
+Need-levels of the Pawn
