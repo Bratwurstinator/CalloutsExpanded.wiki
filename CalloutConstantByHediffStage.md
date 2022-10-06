@@ -1,4 +1,4 @@
-CS Definition:
+C# Definition:
 ```cs
 public class CalloutConstantByHediffStage : Def
 {
