@@ -11,3 +11,21 @@ public class HediffAndStage
     public int stage;
 }
 ```
+
+```xml
+<CalloutsExpanded.CalloutConstantByHediffStage>
+    <defName>CalloutsExpanded_ExtremeInfection</defName>
+    <hediffsAndStages>
+        <li>
+            <hediffDef>WoundInfection</hediffDef>
+            <stage>2</stage>
+        </li>
+        <li>
+            <hediffDef>WoundInfection</hediffDef>
+            <stage>3</stage>
+        </li>
+    </hediffsAndStages>
+    <name>EXTREMEINFECTION</name>
+    <value>true</value>
+</CalloutsExpanded.CalloutConstantByHediffStage>
+```
