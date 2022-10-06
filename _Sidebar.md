@@ -1,7 +1,7 @@
-## [Home]():
+### [Home]():
 [Introduction: Callouts](wiki#how-do-callouts-work)    
 [Introduction: CalloutsExpanded](wiki#why-use-calloutsexpanded)    
-## Constants:
+### Constants:
 [CalloutConstantByThingDef](CalloutConstantByThingDef)    
 [CalloutConstantByPawnkindDef](CalloutConstantByPawnkindDef)    
 [CalloutConstantByHediffDef](CalloutConstantByHediffDef)    
