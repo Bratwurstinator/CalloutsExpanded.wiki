@@ -28,3 +28,5 @@ As of right now, constants can be defined by
 [Hediffs afflicting the Pawn](CalloutConstantByHediffDef)    
 [Hediffs at specific Stages](CalloutConstantByHediffStage)    
 [Need-levels of the Pawn](CalloutConstantByNeedDef)    
+    
+Furthermore, it allows Callouts to happen during interactions with Traders
