@@ -1,6 +1,3 @@
-Welcome to the CalloutsExpanded wiki!    
-This mod expands on the possibilities Callouts offers for specific rules.
-
 ## How does Callouts work?
 Callouts uses the RimWorld RulePackDef system. An example for a possible rule would be    
 `<li>rule(MILD!=true)->I'll see you in hell[callout_potential_insult]</li>`    
@@ -20,8 +17,8 @@ The constant 'MILD' evaluates to true if the Pawn is Kind or a Wimp, as defined 
 </CM_Callouts.CalloutConstantByTraitDef>
 ```
 
-## Ok, then what does this mod do?
-CalloutsExpanded adds several new ways to define such constants.    
+## Why use CalloutsExpanded?
+This mod adds several new ways to define such constants.    
 As of right now, constants can be defined by    
 [ThingDef of the Pawn](CalloutConstantByThingDef)    
 [PawnKindDef of the Pawn](CalloutConstantByPawnkindDef)    
