@@ -1,4 +1,4 @@
-## How does Callouts work?
+## How do Callouts work?
 Callouts uses the RimWorld RulePackDef system. An example for a possible rule would be    
 `<li>rule(MILD!=true)->I'll see you in hell[callout_potential_insult]</li>`    
 from the RulePack CM_Callouts_RulePack_Attack_Common.    
