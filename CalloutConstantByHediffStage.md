@@ -12,6 +12,7 @@ public class HediffAndStage
     public int stage;
 }
 ```
+
 Example XML Constant
 ```xml
 <CalloutsExpanded.CalloutConstantByHediffStage>
