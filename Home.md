@@ -1,1 +1,13 @@
 Welcome to the CalloutsExpanded wiki!
+This mod expands on the possibilities Callouts offers for specific rules.
+
+## How does Callouts work?
+Callouts uses the RimWorld RulePackDef system. An example for a possible rule would be
+`<li>rule(MILD!=true)->I'll see you in hell[callout_potential_insult]</li>`
+from the RulePack CM_Callouts_RulePack_Attack_Common.
+
+This rule means that any Pawn that is not 'MILD' can scream 'I'll see you in hell', potentially followed by an insult when attacking a foe.
+The constant 'MILD' evaluates to true if the Pawn is Kind or a Wimp, as defined in the document at CM_Callout_MildTraits.
+
+## Ok, then what does this mod do?
+CalloutsExpanded adds several new ways to define such constants.
