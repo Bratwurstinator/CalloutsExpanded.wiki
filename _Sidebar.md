@@ -7,3 +7,5 @@
 [CalloutConstantByHediffDef](CalloutConstantByHediffDef)    
 [CalloutConstantByHediffStage](CalloutConstantByHediffStage)    
 [CalloutConstantByNeedDef](CalloutConstantByNeedDef)    
+### Rulepacks:
+[CM_Callouts_RulePack_Trade](CM_Callouts_RulePack_Trade)
