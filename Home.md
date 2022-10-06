@@ -15,5 +15,5 @@ As of right now, constants can be defined by
 [ThingDef of the Pawn](wiki/CalloutConstantByThingDef)    
 [PawnKindDef of the Pawn](wiki/CalloutConstantByPawnkindDef)    
 [Hediffs afflicting the Pawn](wiki/CalloutConstantByHediffDef)    
-[Hediffs at specific Stages](wiki/CalloutConstantByHediffStage)
-[Need-levels of the Pawn](wiki/CalloutConstantByNeedDef)
+[Hediffs at specific Stages](wiki/CalloutConstantByHediffStage)    
+[Need-levels of the Pawn](wiki/CalloutConstantByNeedDef)    
