@@ -25,7 +25,7 @@ Example Patch:
 <Operation Class="PatchOperationAdd">
     <xpath>Defs/RulePackDef[defName="CM_Callouts_RulePack_Melee_Attack"]/rulePack/rulesStrings</xpath>
     <value>
-        <li>rule(SCARIA==true,p=100)->FLESH, FLESH, FREE FLEEEEESH</li>
+        <li>rule(SCARIA==true)->FLESH, FLESH, FREE FLEEEEESH</li>
     </value>
 </Operation>
 ```
