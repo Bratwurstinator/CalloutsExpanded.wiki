@@ -1,3 +1,4 @@
+CS Definition:
 ```cs
 public class CalloutConstantByHediffStage : Def
 {
@@ -11,7 +12,7 @@ public class HediffAndStage
     public int stage;
 }
 ```
-
+Example XML Constant
 ```xml
 <CalloutsExpanded.CalloutConstantByHediffStage>
     <defName>CalloutsExpanded_ExtremeInfection</defName>
@@ -28,4 +29,14 @@ public class HediffAndStage
     <name>EXTREMEINFECTION</name>
     <value>true</value>
 </CalloutsExpanded.CalloutConstantByHediffStage>
+```
+
+Example Patch:
+```xml
+<Operation Class="PatchOperationAdd">
+    <xpath>Defs/RulePackDef[defName="CM_Callouts_RulePack_Drafted"]/rulePack/rulesStrings</xpath>
+    <value>
+        <li>rule(EXTREMEINFECTION==true)->You really expect me to put up a fight?</li>
+    </value>
+</Operation>
 ```
