@@ -1,4 +1,4 @@
-Welcome to the CalloutsExpanded wiki!
+Welcome to the CalloutsExpanded wiki!    
 This mod expands on the possibilities Callouts offers for specific rules.
 
 ## How does Callouts work?
