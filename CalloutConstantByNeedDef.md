@@ -17,7 +17,7 @@ Example XML Constant:
     <defName>CalloutsExpanded_Unhappy</defName>
     <needDef>Mood</needDef>
     <needLevel>0.5</needLevel>
-    <aboveLevel>false</aboveLevel>             <!-- If this is true, the constant applies when the Need is above NeedLevel. If not, the opposite -->
+    <aboveLevel>false</aboveLevel>             
     <name>UNHAPPY</name>
     <value>true</value>
 </CalloutsExpanded.CalloutConstantByNeedDef>
