@@ -9,6 +9,7 @@ public class CalloutConstantByNeedDef : Def
     public string value;
 }
 ```
+This Constant evaluates to `value` if the Pawn's specified Need is above the specified `needLevel` if `aboveLevel` is true, or if the Pawn's specified Need is below the specified `needLevel` and `aboveLevel` is false.
 
 Example XML Constant:
 ```xml
