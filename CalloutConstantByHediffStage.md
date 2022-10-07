@@ -12,6 +12,7 @@ public class HediffAndStage
     public int stage;
 }
 ```
+This Constant evaluates to `value` if the Pawn has a Hediff with any specified HediffDef and Stage pair as listed in `hediffsAndStages`
 
 Example XML Constant
 ```xml
