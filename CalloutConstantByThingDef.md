@@ -7,6 +7,7 @@ public class CalloutConstantByThingDef : Def
     public string value;
 }
 ```
+This Constant evaluates to `value` if the defName of the Pawn matches one of the defNames in `thingDefs`
 
 Example XML Constant:
 ```xml
