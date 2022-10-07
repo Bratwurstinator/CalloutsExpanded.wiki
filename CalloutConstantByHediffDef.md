@@ -7,6 +7,7 @@ public class CalloutConstantByHediffDef : Def
     public string value;
 }
 ```
+This Constant evaluates to `value` if the Pawn has a Hediff with a HediffDef included in `hediffDefs`
 
 Example XML Constant:
 ```xml
